@@ -1,0 +1,6 @@
+{
+  "name": "plugin-usage",
+  "version": "0.3.3",
+  "description": "A pane showing how often each plugin and connector is used, this session and overall",
+  "types": "./types/index.d.ts"
+}
